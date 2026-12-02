@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Experience · Margarita Bintsi</title>
+<meta name="description" content="Kyriaki-Margarita Bintsi, PhD: machine learning research scientist working on synthetic data, self-supervised learning and evaluation for health data with limited labels.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE  an editorial academic homepage: classic, calm, precise
+   IDEA   a figure plate of the things she has imaged with ML: a brain section (MRI | tracer microscopy), the Earth's clouds, the Sun's corona
+   PICTURE three rendered discs on a near-black plate under her name; each selected work gets a rendered image plate
+   COLOUR white ground, neutral stone bands, deep earth blue leads, sun orange as the one sharp accent
+   TYPE   EB Garamond for name and headings, Source Sans 3 for text
+   LAYOUT name and links across the top, full-bleed plate beneath; about beside news; 3-column cards */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d1118);--band:light-dark(#f5f5f2,#141922);--ink:light-dark(#172238,#ecebe8);--mute:light-dark(#596579,#9aa5b3);--line:light-dark(#e3e3de,#2a3340);--vio:light-dark(#1f4e79,#8fb8e8);--pink:light-dark(#9b2335,#f08a99);--card:light-dark(#ffffff,#121821)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:76px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 'Source Sans 3',system-ui,-apple-system,Segoe UI,sans-serif;overflow-x:clip}
+a{color:var(--vio);text-decoration-thickness:1px;text-underline-offset:3px}
+a:hover{color:var(--pink)}
+a:focus-visible,button:focus-visible{outline:2px solid var(--pink);outline-offset:3px;border-radius:6px}
+h1,h2,h3{font-family:'EB Garamond',Georgia,serif;font-weight:500;letter-spacing:-.005em;line-height:1.1;margin:0}
+h2{font-size:clamp(30px,3.6vw,40px);margin-bottom:28px}
+h2 small{display:block;font:400 17px/1.5 'Source Sans 3',sans-serif;color:var(--mute);letter-spacing:0;margin-top:8px}
+h3{font-size:19px}
+p{margin:0 0 14px}
+ul{margin:0;padding:0;list-style:none}
+.wrap{max-width:1120px;margin:0 auto}
+.band{padding-block:clamp(44px,6vw,88px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.tint{background:var(--band)}
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 90%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);padding:0 max(5vw,16px)}
+nav .wrap{display:flex;align-items:center;gap:24px;min-height:62px}
+nav .me{font-family:'EB Garamond',Georgia,serif;font-weight:600;font-size:19px;color:var(--ink);text-decoration:none;white-space:nowrap}
+nav .links{display:flex;gap:2px;overflow-x:auto;margin-left:auto;scrollbar-width:none}
+nav .links a{flex:none;color:var(--mute);text-decoration:none;font-size:15px;padding:10px 11px;border-radius:999px}
+nav .links a:hover{color:var(--vio);background:var(--band)}
+.hero{padding-top:clamp(40px,6vw,80px)}
+.hero{padding-bottom:clamp(20px,3vw,36px)}
+.plateband{background:var(--bg);padding:0 max(5vw,16px) clamp(40px,6vw,80px);border-bottom:1px solid var(--line)}
+.plate{max-width:1120px;margin:0 auto;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(14px,3vw,48px)}
+.disc{margin:0;text-align:center}
+.disc img{width:100%;max-width:280px;aspect-ratio:1;display:block;margin:0 auto}
+.disc b{display:block;font-family:'EB Garamond',Georgia,serif;font-weight:600;font-size:20px;margin-top:10px;color:var(--ink)}
+.disc span{display:block;font-size:14px;color:#9aa7b8;line-height:1.45;margin-top:2px}
+.nextline{max-width:1120px;margin:30px auto 0;padding-top:20px;border-top:1px solid #1c232e;text-align:center;color:#9aa7b8;font-size:15px}
+.nextline b{color:#f3a46b;font-weight:600}
+.hero h1{font-size:clamp(42px,6vw,74px);text-wrap:balance}
+.herogrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,380px);gap:clamp(28px,5vw,72px);align-items:center}
+.me-photo{margin:0}
+.me-photo img{display:block;width:100%;aspect-ratio:700/876;object-fit:cover;border-radius:6px;box-shadow:0 18px 40px -24px rgba(20,30,50,.45)}
+.me-photo figcaption{font-size:14px;color:var(--mute);margin-top:10px;font-style:italic;font-family:'EB Garamond',Georgia,serif;font-size:16px}
+@media(max-width:760px){.herogrid{grid-template-columns:minmax(0,1fr)}.me-photo{max-width:300px}}
+.hero .pos{margin:16px 0 4px;font-size:clamp(17px,1.6vw,19px)}
+.hero .pos b{font-weight:600}
+.hero .sub{color:var(--mute);margin:0 0 24px}
+.icons{display:flex;flex-wrap:wrap;gap:10px}
+.icons a{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px 0 12px;border-radius:4px;background:var(--card);border:1px solid var(--line);color:var(--ink);text-decoration:none;font-size:15px;font-weight:500;transition:border-color .2s,color .2s}
+.icons a:hover{border-color:var(--pink);color:var(--pink)}
+.icons svg{width:18px;height:18px;flex:none}
+.intro{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:clamp(32px,5vw,72px);align-items:start}
+.lead{font-family:'EB Garamond',Georgia,serif;font-size:clamp(22px,2.1vw,26px);line-height:1.45;font-weight:400;font-style:italic;margin-bottom:20px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.chips li{padding:6px 14px;border-radius:999px;background:var(--band);color:var(--ink);font-size:14.5px;font-weight:500}
+.news{border-left:2px solid var(--line);padding-left:22px}
+.news h3{margin-bottom:14px}
+.news li{padding:10px 0;position:relative}
+.news li::before{content:"";position:absolute;left:-28px;top:18px;width:10px;height:10px;border-radius:50%;background:var(--pink);border:2px solid var(--bg)}
+.news .d{display:block;font-size:13px;color:var(--mute);font-weight:500}
+.news li.more{display:none}
+.news.open li.more{display:block}
+.linkbtn{font:inherit;font-size:15px;color:var(--vio);background:none;border:0;padding:10px 0;cursor:pointer;min-height:44px}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s}
+.card:hover{transform:translateY(-3px);box-shadow:0 14px 34px -18px color-mix(in srgb,var(--vio) 45%,transparent)}
+.card .fig{position:relative;display:block;aspect-ratio:16/10;background:#fff;border-bottom:1px solid var(--line)}
+.card .fig img{position:absolute;inset:12px;width:calc(100% - 24px);height:calc(100% - 24px);object-fit:contain;display:block}
+.card .body{padding:22px 22px 22px;display:flex;flex-direction:column;flex:1}
+.card .ven{font-size:13px;color:var(--mute);font-weight:600;margin-bottom:8px;display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center}
+.fld{padding:1px 9px;border-radius:999px;color:#fff;font-size:12.5px}
+.f-Brain{background:#3b4452}.f-Earth{background:#1d5bb8}.f-Sun{background:#c4561a}
+.card p{color:var(--mute);font-size:15px;margin:8px 0 14px}
+.card .ls{margin-top:auto;display:flex;flex-wrap:wrap;gap:8px}
+.pill{display:inline-flex;align-items:center;min-height:32px;padding:0 12px;border-radius:999px;border:1px solid var(--line);font-size:13.5px;font-weight:500;text-decoration:none;color:var(--vio)}
+.pill:hover{border-color:var(--pink)}
+.ptools{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:10px}
+.ptools button{font:inherit;font-size:14.5px;min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.ptools button[aria-pressed=true]{background:var(--vio);color:var(--bg);border-color:var(--vio)}
+.ptools button span{opacity:.65;margin-left:6px;font-variant-numeric:tabular-nums}
+.key{font-size:13px;color:var(--mute);margin:4px 0 18px}
+.yr{font-family:'EB Garamond',Georgia,serif;font-size:26px;color:var(--vio);padding:22px 0 6px;border-bottom:1px solid var(--line)}
+.pub{padding:16px 0;border-bottom:1px solid var(--line)}
+.pub .t{font-weight:600;font-size:16.5px;line-height:1.45}
+.pub .a{color:var(--mute);font-size:15px;margin-top:3px}
+.pub .a b{color:var(--ink);font-weight:600}
+.pub .v{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;margin-top:6px;font-size:14.5px}
+.pub .v i{color:var(--ink)}
+.badge{padding:1px 10px;border-radius:999px;background:color-mix(in srgb,var(--pink) 14%,transparent);color:var(--pink);font-weight:600;font-size:13px;white-space:nowrap}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,5vw,72px)}
+.tl li{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:16px;padding:14px 0;border-top:1px solid var(--line)}
+.tl .when{color:var(--mute);font-size:14px;font-variant-numeric:tabular-nums;padding-top:2px}
+.tl .what{font-weight:600}
+.tl .where{color:var(--vio);font-size:15px}
+.tl .note{font-size:15px;color:var(--mute);margin-top:4px}
+.sub2{margin-top:48px}
+.aw li{display:grid;grid-template-columns:3.4em minmax(0,1fr);gap:14px;padding:10px 0;border-top:1px solid var(--line);font-size:15.5px}
+.aw .y{font-family:'EB Garamond',Georgia,serif;color:var(--pink);font-weight:600}
+.aw b{font-weight:600}
+.press{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:20px}
+.press li{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px 22px}
+.press .src{font-size:13px;font-weight:600;color:var(--pink)}
+.press h3{font-size:18px;margin:6px 0 6px}
+.press p{color:var(--mute);font-size:15px;margin:0}
+.talks li{display:grid;grid-template-columns:6.5em minmax(0,1fr);gap:16px;padding:12px 0;border-top:1px solid var(--line)}
+.talks .d{color:var(--mute);font-size:14px;white-space:nowrap;padding-top:2px}
+.talks .e{font-weight:600}
+.talks .k{color:var(--mute);font-size:15px}
+.contact{background:#121c2e;color:#e9ecf2;text-align:center}
+.contact h2{color:#fff}
+.contact .icons a{background:transparent;color:#e9ecf2;border-color:rgba(255,255,255,.28)}
+.contact .icons a:hover{border-color:#fff;color:#fff}
+footer{background:#121c2e;color:#8d97a8;border-top:1px solid #22304a}
+.contact .icons{justify-content:center}
+footer{padding:22px max(5vw,16px);font-size:14px;color:var(--mute)}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}html{scroll-behavior:auto}}
+@media(max-width:900px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}.intro,.two{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:640px){.disc b{font-size:15px;margin-top:10px}.disc span{display:none}.cards{grid-template-columns:minmax(0,1fr)}.tl li,.talks li{grid-template-columns:minmax(0,1fr);gap:2px}nav .wrap{flex-wrap:wrap;gap:0;padding-top:6px}nav .links{margin-left:-11px;width:calc(100% + 11px)}}
+
+/* dark top: header and the brain / Earth / Sun row */
+nav{background:rgba(18,28,46,.95)!important;border-bottom-color:#22304a!important}
+nav .me{color:#fff}
+nav .links a{color:#aab3c2}
+nav .links a:hover{color:#fff;background:rgba(255,255,255,.08)}
+
+.hero,.plateband{background:#121c2e;color:#e9ecf2}
+.plateband{border-bottom:0}
+.hero h1{color:#fff;font-size:clamp(30px,3.9vw,50px);white-space:nowrap}
+@media(max-width:1040px){.hero h1{white-space:normal}}
+@media(max-width:760px){.hero h1{font-size:clamp(34px,9vw,44px)}}
+.hero .pos{color:#e9ecf2}
+.hero .pos b{color:#fff}
+.hero .sub{color:#9aa3b2}
+.hero .icons a{background:transparent;color:#e9ecf2;border-color:rgba(255,255,255,.28)}
+.hero .icons a:hover{border-color:#fff;color:#fff}
+.me-photo img{box-shadow:0 22px 50px -20px rgba(0,0,0,.8)}
+.me-photo figcaption{color:#9aa3b2}
+.plateband .disc b{color:#e9ecf2}
+
+
+.pagehead{background:#121c2e;color:#e9ecf2;padding:clamp(40px,6vw,72px) max(5vw,16px) clamp(32px,4vw,52px)}
+.pagehead h1{color:#fff;font-size:clamp(36px,4.6vw,56px)}
+.pagehead p{color:#9aa3b2;margin:12px 0 0;max-width:62ch}
+.pagehead a{color:#cfe0ff}
+nav .links a[aria-current=page]{color:#fff;background:rgba(255,255,255,.1)}
+.pagehead+.band{padding-top:clamp(28px,4vw,48px)}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-mail" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M3 6h18v12H3zM3 7l9 6 9-6"/></symbol>
+  <symbol id="i-scholar" viewBox="0 0 24 24"><path fill="currentColor" d="M12 3 1 9.5l11 6.5 9-5.3V17h2V9.5zM5 13.6V17c0 1.7 3.1 4 7 4s7-2.3 7-4v-3.4l-7 4.1z"/></symbol>
+  <symbol id="i-gh" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-3.2 19.5c.5.1.7-.2.7-.5v-1.7c-2.8.6-3.4-1.3-3.4-1.3-.5-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.5 2.4 1.1 2.9.8.1-.7.4-1.1.6-1.3-2.2-.3-4.6-1.1-4.6-5a3.9 3.9 0 0 1 1-2.7 3.6 3.6 0 0 1 .1-2.7s.8-.3 2.8 1a9.6 9.6 0 0 1 5 0c1.9-1.3 2.8-1 2.8-1 .5 1.4.2 2.4.1 2.7a3.9 3.9 0 0 1 1 2.7c0 3.9-2.4 4.7-4.6 5 .4.3.7.9.7 1.9V21c0 .3.2.6.7.5A10 10 0 0 0 12 2z"/></symbol>
+  <symbol id="i-in" viewBox="0 0 24 24"><path fill="currentColor" d="M4.5 3.5a2 2 0 1 1 0 4 2 2 0 0 1 0-4zM3 9h3v12H3zm6 0h2.9v1.7c.4-.8 1.4-1.9 3.4-1.9 3.6 0 4.2 2.3 4.2 5.4V21h-3v-6c0-1.5 0-3.3-2-3.3s-2.4 1.6-2.4 3.2V21H9z"/></symbol>
+</svg>
+
+<nav aria-label="Pages"><div class="wrap">
+  <a class="me" href="index.html">Margarita Bintsi</a>
+  <div class="links">
+    <a href="index.html#about">About</a><a href="index.html#work">Selected work</a><a href="publications.html">Publications</a><a href="experience.html" aria-current="page">Experience</a><a href="talks.html">Talks</a><a href="index.html#press">Press</a><a href="#contact">Contact</a>
+  </div>
+</div></nav>
+
+<header class="pagehead"><div class="wrap"><h1>Experience &amp; education</h1><p>Research positions, degrees, fellowships and awards.</p></div></header>
+<section class="band" id="experience"><div class="wrap two">
+  <div>
+    <h2>Experience</h2>
+    <ul class="tl">
+      <li><span class="when">2024 – now</span><div><div class="what">Postdoctoral Research Fellow</div><div class="where">Martinos Center, Harvard Medical School &amp; MGH</div><div class="note">Synthetic data and self-supervised learning for fibre and axon segmentation; evaluation methodology; supervision of three junior researchers.</div></div></li>
+      <li><span class="when">2024; 2025 – now</span><div><div class="what">AI Team Lead, then Team Advisor</div><div class="where">ESA Earth System Lab</div><div class="note">Self-supervised transformers and masked autoencoders for 3D cloud reconstruction from multi-sensor satellite data.</div></div></li>
+      <li><span class="when">2019 – 2024</span><div><div class="what">PhD Researcher</div><div class="where">Imperial College London</div><div class="note">Interpretable multimodal brain age estimation and population-graph neural networks on UK Biobank.</div></div></li>
+      <li><span class="when">2022</span><div><div class="what">Researcher</div><div class="where">NASA Frontier Development Lab</div><div class="note">SuNeRF, a neural radiance field of the solar corona, and MEGS-AI, EUV irradiance estimation with Monte Carlo dropout uncertainty.</div></div></li>
+      <li><span class="when">2021</span><div><div class="what">Research Intern</div><div class="where">Microsoft Research Cambridge</div><div class="note">ML components for the Holographic Storage Device project (Optics for the Cloud).</div></div></li>
+      <li><span class="when">2015 – 2017</span><div><div class="what">Co-founder &amp; Data Scientist</div><div class="where">Project Amanda, Thessaloniki</div><div class="note">Real-time user-state modelling from Microsoft Band and EEG signals to adapt VR content; US patent.</div></div></li>
+    </ul>
+  </div>
+  <div>
+    <h2>Education</h2>
+    <ul class="tl">
+      <li><span class="when">2019 – 2024</span><div><div class="what">PhD in Computing</div><div class="where">Imperial College London</div><div class="note">Deep learning for interpretable brain age estimation. Supervisors: Prof. Daniel Rueckert, Prof. Alexander Hammers.</div></div></li>
+      <li><span class="when">2019</span><div><div class="what">International Computer Vision Summer School (ICVSS)</div><div class="where">Sicily, Italy</div></div></li>
+      <li><span class="when">2018 – 2019</span><div><div class="what">MRes in Medical Imaging Sciences</div><div class="where">King's College London</div><div class="note">Distinction; Best Project Prize, Image Computing stream.</div></div></li>
+      <li><span class="when">2011 – 2017</span><div><div class="what">MEng in Electrical &amp; Computer Engineering</div><div class="where">Aristotle University of Thessaloniki</div><div class="note">Top 14% of class. Thesis on deep learning for 256-channel EEG in VR, published in Scientific Reports.</div></div></li>
+    </ul>
+    <h2 class="sub2">Awards</h2>
+    <ul class="aw" id="awards"></ul>
+  </div>
+</div></section>
+
+<section class="band contact" id="contact"><div class="wrap">
+  <h2>Get in touch</h2>
+  <div class="icons">
+    <a href="mailto:margaritabintsi@outlook.com"><svg><use href="#i-mail"/></svg>Email</a>
+    <a href="https://scholar.google.com/citations?user=A4B8Wf4AAAAJ&amp;hl=en"><svg><use href="#i-scholar"/></svg>Scholar</a>
+    <a href="https://github.com/bintsi"><svg><use href="#i-gh"/></svg>GitHub</a>
+    <a href="https://www.linkedin.com/in/margarita-kyriaki-bintsi/"><svg><use href="#i-in"/></svg>LinkedIn</a>
+  </div>
+</div></section>
+<footer><div class="wrap">© 2026 Kyriaki-Margarita Bintsi<br>Images: glass brain rendered from the MNI ICBM152 2009 template (McConnell Brain Imaging Centre) with network regions from Seitzman et al. (2020); Earth from NASA Blue Marble and NASA cloud imagery; the Sun from Solar Orbiter/EUI (ESA &amp; NASA); project figures from the papers.</div></footer>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let seed=1;const pts=(a)=>a.map(p=>p[0].toFixed(1)+' '+p[1].toFixed(1)).join(' L');
+const rnd=()=>(seed=seed*16807%2147483647)/2147483647;const R=(a,b)=>a+rnd()*(b-a);
+
+/* news */
+const news=[
+ ['Sep 2026','At MICCAI 2026 in Strasbourg: a main-conference poster, plus orals at CDMRI and SASHIMI from students I supervise.'],
+ ['Jun 2026','Poster at OHBM 2026 in Bordeaux on domain-randomised microscopy synthesis.'],
+ ['2026','Our ESA Earth System Lab team was approved as an ISSI International Team.'],
+ ['Dec 2025','Best ML Innovation Award at the Climate Change AI workshop, NeurIPS 2025.'],
+ ['2025','Awarded the DAAD AInet Fellowship (Postdoc-NeT-AI, Explainable AI).'],
+ ['Oct 2025','Invited talk at the Boston Medical Imaging Workshop on tractography-driven synthetic data.'],
+ ['Sep 2025','Oral at CDMRI @ MICCAI 2025 in Daejeon on fully automated fibre bundle segmentation.'],
+ ['Feb 2025','Invited talk at the Stanford MedAI seminar series.'],
+ ['Nov 2024','Joined the Martinos Center at Harvard Medical School &amp; MGH as a postdoc.'],
+ ['2024','Completed my PhD at Imperial College London; poster honourable mention at MICCAI 2024.']
+];
+($('newslist')||{}).innerHTML=news.map(([d,t],i)=>`<li${i>5?' class="more"':''}><span class="d">${d}</span>${t}</li>`).join('');
+const nb=$('newsmore'),nw=$('news');
+nb&&nb.addEventListener('click',()=>{const o=nw.classList.toggle('open');nb.textContent=o?'Show less':'Show more';nb.setAttribute('aria-expanded',o)});
+
+const FIG={};
+const work=[
+ {f:'Brain',art:'histo',ven:'MICCAI 2026',t:'Tractography-driven synthetic data for fibre bundle segmentation',d:'Training data synthesised from diffusion MRI, so segmentation models learn from almost no manual annotation of tracer histology.',ls:[['Paper','https://arxiv.org/abs/2606.26898'],['Code','https://github.com/lincbrain/synthetic-tracer-histology-segmentation']]},
+ {f:'Brain',art:'axon',ven:'SASHIMI @ MICCAI 2026 · Oral',t:'AxonSynth: zero-shot 3D axon segmentation',d:'Domain-randomised synthetic volumes that let models segment axons in light-sheet microscopy without any real labels.',ls:[['Paper','https://arxiv.org/abs/2609.31431'],['Code','https://github.com/lincbrain/axonsynth']]},
+  {f:'Brain',art:'graph',ven:'MICCAI 2023',t:'Population graphs for brain age',d:'Adaptive population-graph learning over imaging and non-imaging data, with attention weights that show which phenotypes matter.',ls:[['Paper','https://arxiv.org/abs/2307.04639'],['Code','https://github.com/bintsi/adaptive-graph-learning']]},
+ {f:'Earth',art:'cloud',ven:'NeurIPS 2025 workshop · Best ML Innovation',t:'Global 3D reconstruction of clouds',d:'Self-supervised masked autoencoders turning 2D satellite imagery into 3D cloud maps, including inside tropical cyclones.',ls:[['Paper','https://arxiv.org/abs/2511.04773']]},
+ {f:'Sun',art:'sun',ven:'ApJ Letters 2024 · NVIDIA GTC keynote',t:'SuNeRF: the Sun in 3D',d:'Neural radiance fields that reconstruct the solar corona from a few viewpoints, including the never-observed poles.',ls:[['Paper','https://arxiv.org/abs/2401.16388']]},
+ {art:'eeg',ven:'Scientific Reports 2017',t:'Detecting bullying from brain activity in VR',d:'Deep learning on 256-channel EEG, decomposed into oscillatory modes, to tell bullying from non-bullying scenes in virtual reality and 2D video.',ls:[['Paper','https://doi.org/10.1038/s41598-017-17562-0']]}
+];
+($('cards')||{}).innerHTML=work.map(w=>`<article class="card">${FIG[w.art]?`<a class="fig" href="${esc((w.ls[0]||[])[1]||'#')}"><img src="${FIG[w.art]}" alt="Figure 1 of the paper: ${esc(w.t)}"></a>`:''}<div class="body"><div class="ven">${esc(w.ven)}</div><h3>${esc(w.t)}</h3><p>${esc(w.d)}</p><div class="ls">${w.ls.map(([l,u])=>`<a class="pill" href="${esc(u)}">${esc(l)}</a>`).join('')}</div></div></article>`).join('');
+
+/* publications */
+const ME='Bintsi, K.-M.';
+const pubs=[
+ {y:2026,ty:'c',t:'Tractography-driven synthetic data generation for fiber bundle segmentation in tracer histology',a:'Bintsi, K.-M., Makharia, S., Balbastre, Y., Romero Avila, J., Lehman, J. F., Haber, S. N., & Yendiki, A.',v:'MICCAI 2026',ls:[['paper','https://arxiv.org/abs/2606.26898'],['code','https://github.com/lincbrain/synthetic-tracer-histology-segmentation']]},
+ {y:2026,ty:'c',t:'Topology-aware training and spatial diagnostics for fiber bundle segmentation in tracer histology',a:'Romero Avila, J.†, Bintsi, K.-M., Habte, E., Lehman, J. F., Haber, S. N., & Yendiki, A.',v:'CDMRI @ MICCAI 2026',hi:'Oral',ls:[['paper','https://arxiv.org/abs/2609.04454']]},
+ {y:2026,ty:'c',t:'AxonSynth: domain-randomized synthetic data for zero-shot 3D axon segmentation in light-sheet microscopy',a:'Gaibor, E.†, Bintsi, K.-M., Mauri, C., Özen, E., Leiva Ureta, C. L., Bellatif, Z., Maffei, C., Li, W., Wu, Z., Hillman, E., Balbastre, Y., & Yendiki, A.',v:'SASHIMI @ MICCAI 2026',hi:'Oral',ls:[['paper','https://arxiv.org/abs/2609.31431'],['code','https://github.com/lincbrain/axonsynth']]},
+ {y:2026,ty:'p',t:'Hierarchical X-ray microscopy and mesoscopic diffusion MRI in the same brain reveal the human connectome across scales',a:'Chourrout, M., Gong, T., Schalek, R., …, Bintsi, K.-M., …, Lichtman, J. W., Yendiki, A., & Walsh, C. L.',v:'bioRxiv',ls:[['doi','https://doi.org/10.64898/2026.04.02.716198']]},
+ {y:2026,ty:'a',t:'Domain-randomized synthesis of microscopy images from dMRI tractography for axon bundle segmentation',a:'Bintsi, K.-M., Makharia, S., Balbastre, Y., Wu, J., Lehman, J. F., Haber, S. N., & Yendiki, A.',v:'OHBM 2026, Bordeaux',hi:'Poster'},
+ {y:2025,ty:'c',t:'Global 3D reconstruction of clouds & tropical cyclones',a:'Ermis, S., Aybar, C., Freischem, L., Girtsou, S., Bintsi, K.-M., Diaz Salas-Porras, E., Eisinger, M., Jones, W., Jungbluth, A., Tremblay, B., et al.',v:'Climate Change AI @ NeurIPS 2025',hi:'Best ML Innovation Award',ls:[['paper','https://arxiv.org/abs/2511.04773']]},
+ {y:2025,ty:'c',t:'Fully automated segmentation of fiber bundles in anatomic tracing data',a:'Bintsi, K.-M., Balbastre, Y., Wu, J., Lehman, J. F., Haber, S. N., & Yendiki, A.',v:'CDMRI @ MICCAI 2025',hi:'Oral',ls:[['paper','https://arxiv.org/abs/2508.12942']]},
+ {y:2024,ty:'j',t:'SuNeRF: 3D reconstruction of the solar EUV corona using neural radiance fields',a:'Jarolim, R., Tremblay, B., Muñoz-Jaramillo, A., Bintsi, K.-M., et al.',v:'The Astrophysical Journal Letters, 961, L31',ls:[['paper','https://arxiv.org/abs/2401.16388'],['doi','https://doi.org/10.3847/2041-8213/ad12d2']]},
+ {y:2024,ty:'j',t:'Are population graphs really as powerful as believed?',a:'Müller, T. T., Starck, S., Bintsi, K.-M., Ziller, A., Braren, R., Kaissis, G., & Rueckert, D.',v:'Transactions on Machine Learning Research',ls:[['openreview','https://openreview.net/forum?id=TTRDCVnbjI']]},
+ {y:2024,ty:'j',t:'A survey on graph construction for geometric deep learning in medicine: Methods and recommendations',a:'Müller, T. T., Starck, S., Dima, A., Wunderlich, S., Bintsi, K.-M., Zaripova, K., et al.',v:'Transactions on Machine Learning Research',ls:[['paper','https://mlanthology.org/tmlr/2024/muller2024tmlr-survey']]},
+ {y:2024,ty:'c',t:'3D cloud reconstruction through geospatially-aware masked autoencoders',a:'Girtsou, S., Diaz Salas-Porras, E., Freischem, L., Massant, J., Bintsi, K.-M., Castiglione, G., Jones, W., Eisinger, M., Johnson, E., Jungbluth, A., et al.',v:'ML and the Physical Sciences @ NeurIPS 2024',ls:[['paper','https://arxiv.org/abs/2501.02035']]},
+ {y:2023,ty:'c',t:'Multimodal brain age estimation using interpretable adaptive population-graph learning',a:'Bintsi, K.-M., Baltatzis, V., Potamias, R. A., Hammers, A., & Rueckert, D.',v:'MICCAI 2023',ls:[['paper','https://arxiv.org/abs/2307.04639'],['code','https://github.com/bintsi/adaptive-graph-learning']]},
+ {y:2023,ty:'c',t:'A comparative study of population-graph construction methods and graph neural networks for brain age regression',a:'Bintsi, K.-M., Müller, T. T., Starck, S., Baltatzis, V., Hammers, A., & Rueckert, D.',v:'GRAIL @ MICCAI 2023',hi:'Oral',ls:[['paper','https://arxiv.org/abs/2309.14816']]},
+ {y:2023,ty:'c',t:'Extended graph assessment metrics for regression and weighted graphs',a:'Müller, T. T., Starck, S., Feiner, L. F., Bintsi, K.-M., Rueckert, D., & Kaissis, G.',v:'GRAIL @ MICCAI 2023',ls:[['paper','https://arxiv.org/abs/2307.10112']]},
+ {y:2023,ty:'a',t:'Graph learning for brain age classification',a:'Bintsi, K.-M., Hammers, A., & Rueckert, D.',v:'ISBI 2023',hi:'Poster'},
+ {y:2022,ty:'c',t:'SuNeRF: Validation of a 3D global reconstruction of the solar corona using simulated EUV images',a:'Bintsi, K.-M., et al.',v:'ML and the Physical Sciences @ NeurIPS 2022',ls:[['paper','https://arxiv.org/abs/2211.14879']]},
+ {y:2022,ty:'c',t:'GraphWalks: Efficient shape-agnostic geodesic shortest path estimation',a:'Potamias, R. A., Neofytou, A., Bintsi, K.-M., & Zafeiriou, S.',v:'CVPR Workshops 2022',ls:[['paper','https://arxiv.org/abs/2205.15217']]},
+ {y:2021,ty:'c',t:'Voxel-level importance maps for interpretable brain age estimation',a:'Bintsi, K.-M., Baltatzis, V., Hammers, A., & Rueckert, D.',v:'iMIMIC @ MICCAI 2021',hi:'Oral',ls:[['paper','https://arxiv.org/abs/2108.05388']]},
+ {y:2021,ty:'c',t:'The effect of the loss on generalization: Empirical study on synthetic lung nodule data',a:'Baltatzis, V., Le Folgoc, L., Ellis, S., Martinez Manzanera, O. E., Bintsi, K.-M., Nair, A., Desai, S., Glocker, B., & Schnabel, J. A.',v:'iMIMIC @ MICCAI 2021',ls:[['paper','https://arxiv.org/abs/2108.04815']]},
+ {y:2021,ty:'c',t:'The pitfalls of sample selection: A case study on lung nodule classification',a:'Baltatzis, V., Bintsi, K.-M., Le Folgoc, L., Martinez Manzanera, O. E., Ellis, S., Nair, A., Desai, S., Glocker, B., & Schnabel, J. A.',v:'PRIME @ MICCAI 2021',ls:[['paper','https://arxiv.org/abs/2108.05386']]},
+ {y:2020,ty:'c',t:'Patch-based brain age estimation from MR images',a:'Bintsi, K.-M., Baltatzis, V., Kolbeinsson, A., Hammers, A., & Rueckert, D.',v:'MLCN @ MICCAI 2020',hi:'Oral',ls:[['paper','https://arxiv.org/abs/2008.12965']]},
+ {y:2018,ty:'pt',t:'Using virtual reality for behavioral analysis',a:'Bintsi, K.-M., Baltatzis, V., Apostolidis, G. K., Hadjileontiadis, L. J., et al.',v:'U.S. Patent 9,965,675',ls:[['patent','https://patents.google.com/patent/US9965675']]},
+ {y:2017,ty:'j',t:'Bullying incidences identification within an immersive environment using HD EEG-based analysis: A swarm decomposition and deep learning approach',a:'Bintsi, K.-M.*, Baltatzis, V.*, Apostolidis, G. K., Hadjileontiadis, L. J., et al.',v:'Scientific Reports, 7, 17292',ls:[['doi','https://doi.org/10.1038/s41598-017-17562-0']]}
+];
+const types=[['all','All'],['first','First author'],['j','Journals'],['c','Conferences & workshops'],['p','Preprints'],['a','Abstracts'],['pt','Patents']];
+const match=(p,f)=>f==='all'||(f==='first'?p.a.startsWith(ME):p.ty===f);
+const pl=$('pubs');
+const render=f=>{const list=pubs.filter(p=>match(p,f));let out='',last=0;list.forEach(p=>{if(p.y!==last){out+=`<div class="yr">${p.y}</div>`;last=p.y}
+  out+=`<div class="pub"><div class="t">${esc(p.t)}</div><div class="a">${esc(p.a).split(esc(ME)).join('<b>'+esc(ME)+'</b>')}</div><div class="v"><i>${esc(p.v)}</i>${p.hi?`<span class="badge">${esc(p.hi)}</span>`:''}${(p.ls||[]).map(([l,u])=>`<a href="${esc(u)}">[${esc(l)}]</a>`).join('')}</div></div>`});pl.innerHTML=out};
+if(pl)render('all');
+
+/* awards and talks */
+const awards=[[2026,'ISSI International Team','approved, ESA Earth System Lab team'],[2025,'DAAD AInet Fellowship','Postdoc-NeT-AI, Explainable AI'],[2025,'Best ML Innovation Award','Climate Change AI @ NeurIPS 2025'],[2024,'Poster Honourable Mention','MICCAI 2024'],[2023,'Finalist','UCL London Hopper Colloquium'],[2022,'Travel Grant','GeoMedIA'],[2019,'Best Project Prize','MRes, King\'s College London'],[2017,'3rd Prize','PolyU Global Student Challenge, Hong Kong'],[2017,'Award of Excellence','Aristotle University of Thessaloniki'],[2016,'1st Place, World Finals','Microsoft Imagine Cup, World Citizenship']];
+($('awards')||{}).innerHTML=awards.map(([y,h,d])=>`<li><span class="y">${y}</span><div><b>${esc(h)}</b>, ${esc(d)}</div></li>`).join('');
+const talks=[['Sep 2026','MICCAI 2026, Strasbourg','Main-conference poster; CDMRI oral'],['Jun 2026','OHBM 2026, Bordeaux','Poster'],['Oct 2025','Boston Medical Imaging Workshop','Invited talk'],['Sep 2025','CDMRI @ MICCAI 2025, Daejeon','Oral'],['Feb 2025','Stanford MedAI Seminar Series','Invited talk'],['May 2024','UCL, James Cole\'s Lab','Invited talk'],['Oct 2023','MICCAI 2023, Vancouver','Main-conference poster; GRAIL oral'],['Apr 2023','ISBI 2023, Cartagena','Poster'],['Dec 2022','NeurIPS 2022, New Orleans','Poster, Machine Learning and the Physical Sciences workshop'],['Oct 2021','iMIMIC @ MICCAI 2021','Oral'],['Oct 2020','MLCN @ MICCAI 2020','Oral'],['Oct 2016','WE Day Toronto; Microsoft Ignite','Panels']];
+($('talklist')||{}).innerHTML=talks.map(([d,e,k])=>`<li><span class="d">${esc(d)}</span><div><div class="e">${esc(e)}</div><div class="k">${esc(k)}</div></div></li>`).join('');
+}
+</script>
+</body>
+</html>
